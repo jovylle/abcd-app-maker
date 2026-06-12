@@ -1,0 +1,8 @@
+{
+  "name": "efgh Todo App",
+  "version": "1.0.0",
+  "author": "your friend",
+  "entry": "index.html",
+  "icon": "assets/icon.svg",
+  "description": "A simple todo app"
+}

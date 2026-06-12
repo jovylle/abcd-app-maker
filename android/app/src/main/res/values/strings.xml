@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">abcd</string>
+    <string name="title_activity_main">abcd</string>
+    <string name="package_name">com.abcd.appmaker</string>
+    <string name="custom_url_scheme">com.abcd.appmaker</string>
+</resources>
